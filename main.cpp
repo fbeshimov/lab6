@@ -1,213 +1,190 @@
 #include <iostream>
 using namespace std;
-//Problem1
+//problm1
+// void cyclicSwap(int *a, int *b, int *c) {
+//     int temp = *a;
+//     *a = *b;
+//     *b = *c;
+//     *c = temp;
+// }
 // int main() {
-//     double a, b;
-//     cout << "Enter two numbers: " << endl;
-//     cin >> a >> b;
-//     cout << "Product = " << a * b << endl;
+//     int a = 3, b = 7, c = 10;
+//     cyclicSwap(&a, &b, &c);
+//     cout <<"a = "<< a << "\n" <<"b = "<< b << "\n" <<"c = "<< c << endl;
 //     return 0;
 // }
-//Problem2
+//problem2
+// int cmpAsc(int*a, int* b) {
+//     return *a > *b;
+// }
+// int cmpDesc(int*a, int* b) {
+//     return *a < *b;
+// }
+// void sortWithCompractor(int* arr, int n, int (*cmp)(int*, int*)) {
+//     for (int i = 0; i < n - 1; i++)
+//         for (int j = n - i - 1; j < n; j++)
+//             if (cmp(arr + j, arr + j + 1) > 0)
+//                 swap(arr[j], arr[j + 1]);
+// }
 // int main() {
-//     double v1, v2, t;
-//     cout << "Enter v1, v2 and t: ";
-//     cin >> v1 >> v2 >> t;
-//     cout << "a = " << v1 / t - v2 / t << endl;
+//     int arr[] = {5, 2, 9, 1};
+//     int n = 4;
+//     int arrAsc[4] = {5, 2, 9, 1};
+//     sortWithCompractor(arrAsc, n, cmpAsc);
+//     cout << "Ascending: ";
+//     for (int i = 0; i < n; i++)
+//         cout << arrAsc[i] << " ";
+//     cout << "Descending: ";
+//     int arrDesc[4] = {5, 2, 9, 1};
+//     sortWithCompractor(arrDesc, n, cmpDesc);
+//     for (int i = 0; i < n; i++)
+//         cout << arrDesc[i] << " ";
 //     return 0;
 // }
-//Problem3
-// int main() {
-//     double r;
-//     const double pi = 3.141592653589793;
-//     cout << "Enter the radius of the circle: ";
-//     cin >> r;
-//     cout << "Circumference is: " << pi * 2 * r << endl;
-//     cout << "Area of the circle is: " << pi * r * r << endl;
-//     return 0;
+//problem3
+// int cmpAsc(int* a, int* b) {
+//     return *a > *b;
 // }
-//Problem4
-// int main() {
-//     double a,b;
-//     cout << "Enter two sides of a rectangle(a and b): " << endl;
-//     cin >> a >> b;
-//     cout << "The circumference of rectangle is: " << 2*(a+b) << endl;
-//     cout << "The area of rectangle is: " << a*b << endl;
+//
+// int cmpDesc(int* a, int* b) {
+//     return *a < *b;
 // }
-//Problem5
-// int main() {
-//     double a, b;
-//     cout << "Enter two numbers a and b: " << endl;
-//     cin >> a >> b;
-//     a = a + b;
-//     b = a - b;
-//     a = a - b;
-//     cout << a << endl;
-//     cout << b << endl;
-//     return 0;
-// }
-//Problem6
-// int main() {
-//     int n;
-//     int factorial = 1;
-//     cout << "Enter a positive integer: ";
-//     cin >> n;
-//     for (int i = 1; i <= n; i++) {
-//         factorial *= n;
-//     }
-//     cout << "Factorial of " << n << " = " << factorial << endl;
-//     return 0;
-// }
-//Problem7
-// int main() {
-// int num1, num2;
-// cout << "Enter 2 numbers to find gcd: " << endl;
-//     cin >> num1 >> num2;
 //
-//     cout << "GCD of " <<num1 << " and " << num2 << " => " << (num1, num2) << endl;
-//
-//     return 0;
-//
-// }
-//Problem8
-// int main() {
-//     double a, b, c;
-//
-//     cout << "Enter three numbers: ";
-//     cin >> a >> b >> c;
-//
-//     cout << "Maximum = " << max(a, b,c) << endl;
-//     cout << "Minimum = " << min(a, b, c) << endl;
-//
-//     return 0;
-// }
-//Problem9
-// int main() {
-//     double num1, num2;
-//     char operation;
-//
-//     cout << "Enter an expression: ";
-//     cin >> num1 >> operation >> num2;
-//
-//
-//     switch (operation) {
-//         case '+':
-//             cout << num1 + num2;
-//             break;
-//         case '-':
-//             cout << num1 - num2;
-//             break;
-//         case '*':
-//             cout << num1 * num2;
-//             break;
-//         case '/':
-//             cout << num1 / num2;
-//             break;
-//         default:
-//             cout << "Invalid operator!" << endl;
-//             return 0;
-//     }
-// }
-//Problem10
-// int getTriangularNumber(int m) {
-//     return m * (m + 1) / 2;
-// }
-// int main() {
-//     cout << "The first 5 triangular numbers are:\n";
-//
-//     for (int i = 1; i <= 5; i++) {
-//         cout << "T(" << i << ") = " << getTriangularNumber(i) << endl;
-//     }
-//
-//     return 0;
-// }
-//Problem11
-// void displayEven(int number)
-// {
-//     cout << "Even digits: ";
-//
-//     if (number < 0)
-//         number = -number;
-//
-//     bool found = false;
-//
-//     while (number > 0)
-//     {
-//         int digit = number % 10;
-//         if (digit % 2 == 0)
-//         {
-//             cout << digit << " ";
-//             found = true;
+// void sortWithComparator(int* arr, int n, int (*cmp)(int*, int*)) {
+//     for (int i = 0; i < n - 1; i++) {
+//         for (int j = 0; j < n - i - 1; j++) {
+//             if (cmp(&arr[j], &arr[j + 1])) {
+//                 swap(arr[j], arr[j + 1]);
+//             }
 //         }
-//         number = number / 10;
 //     }
+// }
 //
-//     if (!found)
-//         cout << "None";
+// int main() {
+//     int arr[] = {5, 2, 9, 1};
+//     int n = sizeof(arr) / sizeof(arr[0]);
+//     int arrAsc[] = {5, 2, 9, 1};
+//     sortWithComparator(arrAsc, n, cmpAsc);
+//     cout << "Ascending: ";
+//     for (int i = 0; i < n; i++) cout << arrAsc[i] << " ";
+//     cout << endl;
+//     int arrDesc[] = {5, 2, 9, 1};
+//     sortWithComparator(arrDesc, n, cmpDesc);
+//     cout << "Descending: ";
+//     for (int i = 0; i < n; i++) cout << arrDesc[i] << " ";
 //
 //     return 0;
 // }
-//Problem12
-// int main() {
-// int num;
-//
-// cout << "Enter a number: ";
-// cin >> num;
-//
-// if (num == cubeOfDigits(num))
-//     cout << num << " is an Armstrong number." << endl;
-// else
-//     cout << num << " is not an Armstrong number." << endl;
-//
-// return 0;
+//problem4
+// int sumKth(int* arr, int n, int k) {
+//     int sum = 0;
+//     int* end = arr + n;
+//     for (int* p = arr; p < end; p += k) {
+//         sum += *p;}
+//     return sum;
 // }
-//Problem13
 // int main() {
-//     int daysInFebruary(int year)
-//     {
-//         if ((year % 400 == 0) || (year % 4 == 0 && year % 100 != 0))
-//             return 29;
-//         else
-//             return 28;
-//     }
-// }
-//Problem14
-// int main()
-// {
-//     double investmentAmount, monthlyInterestRate;
-//     int numberOfYears;
-//
-//     cout << "Enter investment amount: ";
-//     cin >> investmentAmount;
-//
-//     cout << "Enter monthly interest rate (as decimal): ";
-//     cin >> monthlyInterestRate;
-//
-//     cout << "Enter number of years: ";
-//     cin >> numberOfYears;
-//
-//     cout << "Accumulated value is "
-//          << (investmentAmount, monthlyInterestRate, numberOfYears)
-//          << endl;
-//
+//     int arr[] = {4, 1, 7, 3, 9};
+//     int n = 5;
+//     int k = 2;
+//     cout << sumKth(arr, n, k);
 //     return 0;
 // }
-//Problem15
-// int main() {
-//
-//         char startChar, endChar;
-//         int perLine;
-//
-//         cout << "Enter start character: ";
-//         cin >> startChar;
-//
-//         cout << "Enter end character: ";
-//         cin >> endChar;
-//
-//         cout << "Enter number per line: ";
-//         cin >> perLine;
-//
-//         printASCII(startChar, endChar, perLine);
-//
-//         return 0;
+//problem5
+// void insertSorted(int* arr, int n, int v) {
+//     int* end = arr + n;
+//     int* current = end - 1;
+//     while (current >= arr && *current > v) {
+//         *(current + 1) = *current;
+//         current--;
 //     }
+//     *(current + 1) = v;
+// }
+// int main() {
+//     int arr[5] = {1, 4, 6, 9, 0};
+//     int n = 5;
+//     int v = 5;
+//     insertSorted(arr, n, v);
+//     for (int i = 0; i < n; i++) {
+//         cout << arr[i] << " ";
+//     }
+//     return 0;
+// }
+//problem6
+// int* f(int*a,int n,int t,int&s) {
+//     int*l=a, *r = a,sum = 0;
+//     while(r < a + n){sum+=*r++;while(sum>t)sum-=*l++;
+//         if(sum==t){s=r-l;
+//             return l;
+//         }}
+//     s=0;
+//     return 0;
+// }
+// int main() {
+//     int a[]={2,3,5,1,4},n=5,t=6,s,*p=f(a,n,t,s);
+//     for(int i=0;i<s;i++)
+//         cout<<p[i]<<(i<s-1?",":"");
+// }
+//problem7
+// int main(){
+//     int m = 3,n = 4;
+//     int**a = new int*[m];
+//     for(int i = 0;i < m; i++){
+//         a[i]=new int[n];
+//         for(int j = 0;j < n; j++) a[i][j]= i * n + j + 1;
+//     }
+//     cout<<"Original:\n";
+//     for(int i=0;i<m;i++){
+//         for(int j=0;j<n;j++) cout<<a[i][j]<<" ";
+//         cout<<endl;
+//     }
+//     cout<<"Transposed:\n";
+//     for(int i=0;i<n;i++){
+//         for(int j=0;j<m;j++) cout<<a[j][i]<<" ";
+//         cout<<endl;
+//     }
+//     for(int i=0;i<m;i++) delete[] a[i];
+//     delete[] a;
+//     return 0;
+// }
+//problem9
+// const unsigned char* findBytes(const unsigned char* mem, const unsigned char* pattern, int memSize, int patSize) {
+//     if (patSize > memSize) return nullptr;
+//
+//     for (int i = 0; i <= memSize - patSize; i++) {
+//         bool matches = true;
+//         for (int j = 0; j < patSize; j++) {
+//             if (mem[i + j] != pattern[j]) {
+//                 matches = false;
+//                 break;
+//             }
+//         }
+//         if (matches) return &mem[i];
+//     }
+//     return nullptr;
+// }
+// int main() {
+//     unsigned char data1[] = {0x01, 0x45, 0xAA, 0x78, 0x90};
+//     unsigned char pat1[] = {0xAA, 0x78};
+//     const unsigned char* result = findBytes(data1, pat1, 5, 2);
+//     if (result) {
+//         cout << "Found pattern at position " << (result - data1) << endl;
+//     } else {
+//         cout << "Pattern not found (nullptr)" << endl;
+//     }
+//     return 0;
+// }
+// void removeSpaces(char* str) {
+//     char* dst = str;
+//     while (*str) {
+//         if (*str != ' ') *dst++ = *str;
+//         str++;
+//     }
+//     *dst = '\0';
+// }
+// int main() {
+//     char str[] = "C++ is fun";
+//     removeSpaces(str);
+//     cout << str;
+//     return 0;
+// }
